@@ -58,6 +58,7 @@ def drawBlobInfoOnImage(blobs,imgFrame2Copy):
 
             cv2.rectangle(imgFrame2Copy, rect_corner1,rect_corner2, (0,0,255))
 
+
 #reads the data stream and decodes the image from it
 def camread(host):
     stream=urllib.urlopen(host)
